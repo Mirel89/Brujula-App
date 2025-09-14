@@ -3,6 +3,7 @@ import 'users_view.dart';
 import 'comments_view.dart';
 import 'products_view.dart';
 import 'login_view.dart';
+import 'compass_view.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
@@ -74,14 +75,18 @@ class _HomeViewState extends State<HomeView> {
                             padding: const EdgeInsets.symmetric(vertical: 18),
                             backgroundColor: Colors.white,
                             foregroundColor: Color(0xFFBA1B38),
-                            textStyle: const TextStyle(fontWeight: FontWeight.bold),
+                            textStyle: const TextStyle(
+                              fontWeight: FontWeight.bold,
+                            ),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(30),
                             ),
                           ),
                           onPressed: () => Navigator.push(
                             context,
-                            MaterialPageRoute(builder: (_) => const UsersView()),
+                            MaterialPageRoute(
+                              builder: (_) => const UsersView(),
+                            ),
                           ),
                         ),
                         const SizedBox(height: 16),
@@ -92,14 +97,18 @@ class _HomeViewState extends State<HomeView> {
                             padding: const EdgeInsets.symmetric(vertical: 18),
                             backgroundColor: Colors.white,
                             foregroundColor: Color(0xFFBA1B38),
-                            textStyle: const TextStyle(fontWeight: FontWeight.bold),
+                            textStyle: const TextStyle(
+                              fontWeight: FontWeight.bold,
+                            ),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(30),
                             ),
                           ),
                           onPressed: () => Navigator.push(
                             context,
-                            MaterialPageRoute(builder: (_) => const CommentsView()),
+                            MaterialPageRoute(
+                              builder: (_) => const CommentsView(),
+                            ),
                           ),
                         ),
                         const SizedBox(height: 16),
@@ -110,14 +119,40 @@ class _HomeViewState extends State<HomeView> {
                             padding: const EdgeInsets.symmetric(vertical: 18),
                             backgroundColor: Colors.white,
                             foregroundColor: Color(0xFFBA1B38),
-                            textStyle: const TextStyle(fontWeight: FontWeight.bold),
+                            textStyle: const TextStyle(
+                              fontWeight: FontWeight.bold,
+                            ),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(30),
                             ),
                           ),
                           onPressed: () => Navigator.push(
                             context,
-                            MaterialPageRoute(builder: (_) => const ProductsView()),
+                            MaterialPageRoute(
+                              builder: (_) => const ProductsView(),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                        ElevatedButton.icon(
+                          icon: const Icon(Icons.explore),
+                          label: const Text("Brújula"),
+                          style: ElevatedButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(vertical: 18),
+                            backgroundColor: Colors.white,
+                            foregroundColor: Color(0xFFBA1B38),
+                            textStyle: const TextStyle(
+                              fontWeight: FontWeight.bold,
+                            ),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(30),
+                            ),
+                          ),
+                          onPressed: () => Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (_) => const CompassView(),
+                            ),
                           ),
                         ),
                       ],
